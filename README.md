@@ -1,1 +1,1 @@
-# git-warmup
+# Git Remote Practice
